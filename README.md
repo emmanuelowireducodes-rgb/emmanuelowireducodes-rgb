@@ -1,6 +1,8 @@
 # Emmanuel Owiredu
 
-**I build software for the work that happens after a sale, a booking, or a delivery.**
+**Junior software engineer focused on offline-first apps and business operations.**
+
+I build software for the work that happens after a sale, a booking, or a delivery.
 
 I’m studying software engineering at IPMC in Ghana. Before building these tools, I coordinated school operations and managed orders, payments, and deliveries at a block factory. That experience still shapes how I build: make the next action obvious, and keep a record people can trust.
 
@@ -19,6 +21,12 @@ A React and Vite app that brings sales, outstanding customer balances, productio
 
 **Also:** [De-Aim High public demo](https://de-aim-high-school-preview.partedcider128.chatgpt.site), a school office walkthrough with fictional pupils, fees, attendance, and academics.
 
+## What I owned on Order Book
+
+I set the product direction and reviewed the app through seller scenarios: quick entry at the counter, orders that are paid but not yet delivered, reminders for early pickups, and reports that separate cash received from the value of new orders. When a first-time viewer couldn’t tell what the app did from its landing page, I changed the explanation to start with the seller’s problem. A follow-up question about fully paid orders pushed the product beyond debt reminders and toward order tracking and shop reports. This is early feedback, not an adoption or revenue claim.
+
+I use AI-assisted development. The project notes distinguish the decisions I drove from the behavior demonstrated by a test or a working build.
+
 ## How I work
 
 - Model the real workflow first. A delivered order can still be unpaid; cash received is not profit.
@@ -27,4 +35,4 @@ A React and Vite app that brings sales, outstanding customer balances, productio
 
 **Tools I’ve worked with:** JavaScript, TypeScript, React, Python, Django, SQL, PostgreSQL, Supabase, and Git.
 
-**Open to remote junior software engineering, QA, and technical implementation roles.** [Connect on LinkedIn](https://www.linkedin.com/in/owiredu-372568346/)
+**Open to remote junior software engineering roles.** [Connect on LinkedIn](https://www.linkedin.com/in/owiredu-372568346/)
