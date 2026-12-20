@@ -4,7 +4,7 @@
 
 I’m studying software engineering at IPMC in Ghana. Before building these tools, I coordinated school operations and managed orders, payments, and deliveries at a block factory. That experience still shapes how I build: make the next action obvious, and keep a record people can trust.
 
-[See the project screenshots and engineering notes](portfolio/)
+[Watch the four project walkthroughs](https://github.com/emmanuelowireducodes-rgb/emmanuelowireducodes-rgb/releases/tag/portfolio-walkthroughs) · [See screenshots and engineering notes](https://github.com/emmanuelowireducodes-rgb/emmanuelowireducodes-rgb/tree/main/portfolio)
 
 ## Selected engineering work
 
@@ -16,6 +16,8 @@ A Django application that moves a booking through quote, dispatch, delivery proo
 
 ### [Block Factory Management](https://github.com/emmanuelowireducodes-rgb/BlockFactory_Management) · Operations dashboard
 A React and Vite app that brings sales, outstanding customer balances, production, stock, and expenses together. Start at the owner dashboard, then drill into inventory to find what needs attention. The frontend uses a Google Apps Script API.
+
+**Also:** [De-Aim High public demo](https://de-aim-high-school-preview.partedcider128.chatgpt.site), a school office walkthrough with fictional pupils, fees, attendance, and academics.
 
 ## How I work
 
