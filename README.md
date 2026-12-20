@@ -1,52 +1,26 @@
-# Hi, I'm Emmanuel Owiredu 👋
+# Emmanuel Owiredu
 
-🎓 Software Engineering student at IPMC, Ghana.
+**I build software for the work that happens after a sale, a booking, or a delivery.**
 
-I build practical software solutions for real-world business problems, including logistics and business management systems.
+I’m studying software engineering at IPMC in Ghana. Before building these tools, I coordinated school operations and managed orders, payments, and deliveries at a block factory. That experience still shapes how I build: make the next action obvious, and keep a record people can trust.
 
-## 🚀 Featured Projects
+## Selected engineering work
 
-### 🚚 Design Pot Logistics
-A logistics management system supporting bookings, quotations, dispatch, and delivery tracking.
+### [Order Book](https://github.com/emmanuelowireducodes-rgb/order-book) · Offline-first seller tools
+A seller can take a deposit, reserve stock, and mark an order delivered without treating those as the same event. The reports separate cash collected from order value and keep currencies apart. The repository includes a runnable browser demo, regression tests, and a screenshot with fictional orders. [Android release](https://orderbooknexora.pages.dev/) · [Demo screenshot](https://github.com/emmanuelowireducodes-rgb/order-book/blob/main/docs/my-shop.png)
 
-[View Project](https://github.com/emmanuelowireducodes-rgb/design-pot-logistics)
+### [Design Pot Logistics](https://github.com/emmanuelowireducodes-rgb/design-pot-logistics) · Role-based dispatch
+A Django application that moves a booking through quote, dispatch, delivery proof, and cash-on-delivery reconciliation. Admins, clients, riders, and drivers have different workspaces. The repo documents the role boundaries and what’s covered in the local demo versus what needs production verification.
 
-### 🏭 Block Factory Management
-A business management application for monitoring sales, payments, expenses, production, and inventory.
+### [Block Factory Management](https://github.com/emmanuelowireducodes-rgb/BlockFactory_Management) · Operations dashboard
+A React and Vite app that brings sales, outstanding customer balances, production, stock, and expenses together. Start at the owner dashboard, then drill into inventory to find what needs attention. The frontend uses a Google Apps Script API.
 
-[View Project](https://github.com/emmanuelowireducodes-rgb/BlockFactory_Management)
+## How I work
 
-### 💍 Wedding Guestbook Website
-A mobile-friendly wedding website featuring guest messages, photo sharing, and a dashboard for the couple. Developed using React, TypeScript, and Supabase with AI-assisted tools.
+- Model the real workflow first. A delivered order can still be unpaid; cash received is not profit.
+- Test the awkward paths: partial payments, cancellations, role permissions, and returning to the right screen.
+- Document what can be reproduced locally and what still needs verification.
 
-[View Wedding Project](https://github.com/realgeorgeterry-ZOE/THE-WEDDING)
+**Tools I’ve worked with:** JavaScript, TypeScript, React, Python, Django, SQL, PostgreSQL, Supabase, and Git.
 
-[view live project](https://kamifitforchief.netlify.app)
-
-## 🛠️ Technologies
-
-- Python and Django
-- React and TypeScript
-- JavaScript, HTML, and CSS
-- Supabase
-- Git and GitHub
-
-## 🎯 Current Goals
-
-- Grow my software engineering skills.
-- Build useful applications for businesses.
-- Pursue junior developer roles, internships, and freelance opportunities.
-<!--
-**emmanuelowireducod-rgb/emmanuelowireducodes-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Open to remote junior software engineering, QA, and technical implementation roles.** [Connect on LinkedIn](https://www.linkedin.com/in/owiredu-372568346/)
