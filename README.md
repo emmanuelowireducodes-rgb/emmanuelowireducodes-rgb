@@ -4,6 +4,8 @@
 
 I’m studying software engineering at IPMC in Ghana. Before building these tools, I coordinated school operations and managed orders, payments, and deliveries at a block factory. That experience still shapes how I build: make the next action obvious, and keep a record people can trust.
 
+[See the project screenshots and engineering notes](portfolio/)
+
 ## Selected engineering work
 
 ### [Order Book](https://github.com/emmanuelowireducodes-rgb/order-book) · Offline-first seller tools
